@@ -1,40 +1,11 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}">
+---
+layout: default
+---
+<article>
+  <div style="font-size: .9em">
+    <em>by {{ page.author }}</em>
+  </div>
 
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }}</title>
-    <link rel="alternate" type="application/rss+xml" title="Cabaladadá" href="/rss.xml" />
-    <link rel="stylesheet" type="text/css" href="/assets/css/style.css" />
-    <link rel="stylesheet" type="text/css" href="/assets/css/syntax.css" />
-    <link rel="stylesheet" type="text/css" media="(max-width: 900px)" href="/assets/css/handheld.css" />
-  </head>
+  {{ content }}
 
-  <body>
-
-    <header>
-      <h1>{{ page.title }}</h1>
-    </header>
-
-    <nav>
-      {% include menu.html %}
-    </nav>
-
-    <article>
-      <div style="font-size: .9em">
-        <em>by {{ page.author }}</em>
-      </div>
-
-      {{ content }}
-
-    </article>
-
-    <footer>
-      {% include footer.html %}
-    </footer>
-
-  </body>
-
-</html>
-<!-- vim: set tw=0: -->
+</article>
