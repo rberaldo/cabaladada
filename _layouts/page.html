@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% include screen.html cmd=page.prompt title=page.title %}
+<main>
+  <div class="prose page-{{ page.name | split: '.' | first }}">
+{{ content }}
+  </div>
+</main>

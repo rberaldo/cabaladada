@@ -1,0 +1,9 @@
+{%- comment -%} A dot-leader list of posts. Params: posts, limit (optional). {%- endcomment -%}
+{%- assign limit = include.limit | default: 9999 -%}
+<ol class="menu">
+{%- for post in include.posts limit: limit %}
+  {%- assign words = post.content | strip_html | number_of_words -%}
+  {%- assign minutes = words | plus: 219 | divided_by: 220 %}
+  <li><a href="{{ post.url }}"><span class="t" lang="{{ post.lang | default: 'pt-BR' }}">{{ post.title }}</span><span class="dots" aria-hidden="true"></span><span class="m">{% include lang.html lang=post.lang %} {{ minutes }}&#8202;min · <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time></span></a></li>
+{%- endfor %}
+</ol>

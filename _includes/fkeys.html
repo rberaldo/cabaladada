@@ -1,0 +1,14 @@
+{%- assign here = "" -%}
+{%- assign current = 'aria-current="page"' -%}
+{%- if page.url == "/" -%}{%- assign here = "home" -%}
+{%- elsif page.url == "/blog/" -%}{%- assign here = "blog" -%}
+{%- elsif page.collection == "posts" -%}{%- assign here = "blog" -%}{%- assign current = 'aria-current="true"' -%}
+{%- elsif page.url == "/projects/" -%}{%- assign here = "projects" -%}
+{%- elsif page.url == "/about/" -%}{%- assign here = "about" -%}
+{%- endif -%}
+<nav class="fkeys" aria-label="site" lang="en">
+  <a href="/"{% if here == "home" %} {{ current }}{% endif %}><kbd>F1</kbd>/home</a>
+  <a href="/blog/"{% if here == "blog" %} {{ current }}{% endif %}><kbd>F2</kbd>/blog</a>
+  <a href="/projects/"{% if here == "projects" %} {{ current }}{% endif %}><kbd>F3</kbd>/projects</a>
+  <a href="/about/"{% if here == "about" %} {{ current }}{% endif %}><kbd>F4</kbd>/about</a>
+</nav>

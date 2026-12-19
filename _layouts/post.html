@@ -1,11 +1,24 @@
 ---
 layout: default
 ---
-<article>
-  <div style="font-size: .9em">
-    <em>by {{ page.author }}</em>
-  </div>
-
-  {{ content }}
-
-</article>
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | plus: 219 | divided_by: 220 -%}
+{%- capture meta -%}
+<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time> · {% include lang.html lang=page.lang %} · {{ minutes }} min · {{ page.author }}
+{%- endcapture -%}
+{%- capture path -%}~/blog/{{ page.date | date: "%Y/%m/%d" }}{%- endcapture -%}
+{%- capture cmd -%}cat {{ page.slug }}.md{%- endcapture -%}
+{% include screen.html path=path cmd=cmd title=page.title meta=meta %}
+<main>
+  <article class="post">
+    <div class="prose">
+{{ content }}
+    </div>
+    {% if page.previous or page.next %}
+    <nav class="pager" aria-label="more posts" lang="en">
+      {% if page.previous %}<a href="{{ page.previous.url }}" rel="prev"><kbd>PgUp</kbd><span lang="{{ page.previous.lang | default: 'pt-BR' }}">{{ page.previous.title }}</span></a>{% endif %}
+      {% if page.next %}<a href="{{ page.next.url }}" rel="next"><kbd>PgDn</kbd><span lang="{{ page.next.lang | default: 'pt-BR' }}">{{ page.next.title }}</span></a>{% endif %}
+    </nav>
+    {% endif %}
+  </article>
+</main>

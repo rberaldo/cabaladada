@@ -1,0 +1,27 @@
+{%- comment -%}
+  The tube at the top of every page.
+  Params: path, cmd (the command typed at the prompt), title (the big title), meta (a line under it, HTML).
+  home=true shows the login banner instead.
+{%- endcomment -%}
+<header class="site">
+  <div class="screen">
+    <div class="tube">
+{%- if include.home %}
+      <div class="banner">
+        <h1 class="wordmark">cabaladadá</h1>
+        {% include apple.svg %}
+        <p class="wordmark-red" aria-hidden="true">cabaladadá</p>
+      </div>
+      <p class="tagline">{{ site.description | replace: "'", "’" }}, since {{ site.posts.last.date | date: "%Y" }}</p>
+      {% include prompt.html cmd="fortune discordia" %}
+      <p class="out">Hail Eris! All hail Discordia!</p>
+      {% include prompt.html cursor=true %}
+{%- else %}
+      {% include prompt.html path=include.path cmd=include.cmd cursor=true %}
+      <h1>{{ include.title }}</h1>
+      {% if include.meta %}<p class="meta">{{ include.meta }}</p>{% endif %}
+{%- endif %}
+      {% include fkeys.html %}
+    </div>
+  </div>
+</header>

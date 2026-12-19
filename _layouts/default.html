@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}">
+<html lang="{{ page.lang | default: 'en' }}"{% if page.bare %} class="page-lost"{% endif %}>
 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#070a07">
     <title>{{ page.title }}{% if page.collection == "posts" %} · {{ site.title }}{% endif %}</title>
     {% assign description = page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 200 %}
     <meta name="description" content="{{ description | escape }}" />
@@ -13,29 +15,28 @@
     <meta property="og:description" content="{{ description | escape }}" />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta property="og:type" content="{% if page.collection == "posts" %}article{% else %}website{% endif %}" />
-    <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
-    <link rel="apple-touch-icon" href="/assets/images/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title="Cabaladadá" href="/rss.xml" />
+    <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inconsolata.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/fira-sans-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" type="text/css" href="/assets/css/style.css" />
     <link rel="stylesheet" type="text/css" href="/assets/css/syntax.css" />
-    <link rel="stylesheet" type="text/css" media="(max-width: 900px)" href="/assets/css/handheld.css" />
+    <script src="/assets/js/tv.js"></script>
+    {% if page.url == "/" %}<script src="/assets/js/apple.js"></script>{% endif %}
   </head>
 
   <body>
 
-    <header>
-      <h1>{{ page.title }}</h1>
-    </header>
-
-    <nav>
-      {% include menu.html %}
-    </nav>
-
     {{ content }}
 
-    <footer>
+    {% unless page.bare %}
+    <footer class="site" lang="en">
       {% include footer.html %}
     </footer>
+    {% endunless %}
 
   </body>
 

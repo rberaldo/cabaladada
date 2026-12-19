@@ -1,16 +1,14 @@
 ---
-layout: default
+layout: page
 title: blog archives (rants!)
+prompt: ls -R ~/blog/
 ---
-
-<div id="container">
-{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
-{% for year in years %}
-  <h3>{{ year.name }}</h3>
-  <ul>
-  {% for post in year.items %}
-    <li>{{ post.date | date:"%b" }} » <a href="{{ post.url }}">{{ post.title }}</a></li>
-  {% endfor %}
-  </ul>
-{% endfor %}
+<div class="archive">
+{%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{%- for year in years %}
+  <section aria-labelledby="y{{ year.name }}">
+    <h2 id="y{{ year.name }}" class="cmdline">~/blog/{{ year.name }}:</h2>
+    {% include post-list.html posts=year.items %}
+  </section>
+{%- endfor %}
 </div>
