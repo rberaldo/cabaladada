@@ -1,4 +1,7 @@
 baseurl: /
+url: https://cabaladada.org
+title: cabaladadá
+description: Rafael Beraldo's rants
 markdown: kramdown
 permalink: pretty
 lsi: false
