@@ -11,7 +11,7 @@ body {
 }
 
 a {
-  color:#CD0000;
+  color:#FF5555;
   text-decoration:none;
   transition: background-color .6s;
   -webkit-transition: background-color .6s; /* Safari and Chrome */
@@ -27,6 +27,12 @@ hr {
 
 a:hover {
   background-color:#440000;
+}
+
+/* Underline links in the content: colour alone does not set them apart from the text */
+article a, #container a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 h2 {
@@ -74,7 +80,7 @@ li code {
 a code {
   /* Only apply this to code that is a hyperlink */
   color: #161616;
-  background: #CD0000;
+  background: #FF5555;
   border-radius: 5px;
   padding: 0 2px 0px 2px;
   text-decoration:none;
@@ -86,6 +92,7 @@ a code {
 
 a code:hover {
   background-color:#440000;
+  color:#FF5555;
   border-radius: 5px;
   padding: 0 2px 0px 2px;
 }
