@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "News"
 author: Rafael Beraldo
 excerpt: "The code for Cabaladadá is now up on GitHub. Go and grab it!"

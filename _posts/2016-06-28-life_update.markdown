@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "Life update: the last six months"
 author: Rafael Beraldo
 excerpt: Uneventful, ordinary days should be either feared or celebrated. Every major change in my life seems to have happened on such days. And this year it was no different.

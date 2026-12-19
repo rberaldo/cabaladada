@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "Security Now #509 Digest"
 author: Rafael Beraldo
 excerpt: "I'm a big fan of TWIT's Security Now. Since the demise of my favorite show, Linux Outlaws, Security Now has had the highest priority on my playlist. Computer security has always been one of my favorite areas of interest, so I've decided I'll start to put together an actionable digest after listening to the shows."

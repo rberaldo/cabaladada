@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: Harder, better, faster, stronger
 author: Rafael Beraldo
 excerpt: In which I talk about how the blog was rebooted, what’s new and the technology I'm using to write it. I also explain the role of the Business Cat in Cabaladadá’s recent history.

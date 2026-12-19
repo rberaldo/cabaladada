@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "rsync options"
 author: Rafael Beraldo
 excerpt: "In which I discuss what flags I use with the rsync command and a small mnemonics to help me remember them."

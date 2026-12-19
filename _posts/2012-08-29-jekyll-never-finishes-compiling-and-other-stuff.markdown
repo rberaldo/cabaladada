@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "Jekyll never finishes compiling and other stuff"
 author: Rafael Beraldo
 excerpt: "In which I discuss an easy “bugfix”. Really, it was even stupid."

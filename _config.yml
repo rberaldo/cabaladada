@@ -4,3 +4,8 @@ permalink: pretty
 lsi: false
 highlighter: pygments
 exclude: ["deploy.sh", "README.markdown"]
+defaults:
+  - scope:
+      type: posts
+    values:
+      lang: pt-BR

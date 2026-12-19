@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "RSS"
 author: Rafael Beraldo
 excerpt: "We have RSS!"

@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "Security Now #510 Digest"
 author: Rafael Beraldo
 excerpt: "This week we discuss two Apple bugs, how Microsoft is bugging Windows users and a couple of Google Projects that might completely change how we interact with our devices, as well as their security."

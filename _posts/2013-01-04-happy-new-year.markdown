@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: en
 title: "Happy New Year"
 author: "Rafael Beraldo"
 excerpt: "As 3179 YOLD (or 2013) begins, I felt like writing a happy new year post."
