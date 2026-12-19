@@ -12,7 +12,7 @@ body {
   margin: 0 auto;
   width: 868px;
   font-family: Inconsolata-g,Inconsolata,"Envy Code R",monofur,monospace;
-  background: url(/assets/images/binding-dark.png);
+  background: #171717 url(/assets/images/binding-dark.png);
   background-attachment: fixed;
   color:#1FE600;
   font-size: 1.2em;
