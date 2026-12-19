@@ -22,9 +22,6 @@ a {
   color:#FF5555;
   text-decoration:none;
   transition: background-color .6s;
-  -webkit-transition: background-color .6s; /* Safari and Chrome */
-  -moz-transition: background-color .6s; /* Firefox 4 */
-  -o-transition: background-color .6s; /* Opera */
 }
 
 hr {
@@ -48,10 +45,6 @@ h2 {
   font-weight: bold;
 }
 
-.center {
-  text-align: center;
-}
-
 blockquote {
   margin-left: 24px;
 }
@@ -69,16 +62,8 @@ pre {
   border-radius: 5px;
 }
 
-p code {
-  /* Only apply this to code inside paragraphs, thus p code */
-  color: #161616;
-  background: #1FE600;
-  border-radius: 5px;
-  padding: 0 2px 0px 2px;
-}
-
-li code {
-  /* Only apply this to code inside list items */
+/* Inline code in paragraphs, list items and links */
+p code, li code, a code {
   color: #161616;
   background: #1FE600;
   border-radius: 5px;
@@ -86,23 +71,13 @@ li code {
 }
 
 a code {
-  /* Only apply this to code that is a hyperlink */
-  color: #161616;
   background: #FF5555;
-  border-radius: 5px;
-  padding: 0 2px 0px 2px;
-  text-decoration:none;
   transition: background-color .6s;
-  -webkit-transition: background-color .6s; /* Safari and Chrome */
-  -moz-transition: background-color .6s; /* Firefox 4 */
-  -o-transition: background-color .6s; /* Opera */
 }
 
 a code:hover {
   background-color:#440000;
   color:#FF5555;
-  border-radius: 5px;
-  padding: 0 2px 0px 2px;
 }
 
 /* Page title */
@@ -167,12 +142,6 @@ article img {
 }
 
 /* img */
-
-img.center {
-  display: block;
-  margin: 0 auto;
-  margin: 8px;
-}
 
 img.left {
   display: block;
