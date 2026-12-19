@@ -10,7 +10,7 @@ As 3179 YOLD (or 2013) begins, I felt like writing a happy new year post. Happy
 new year!
 
 Blogging-wise, 2012 was a very good year. I [gave Cabaladadá a fresh
-start](/2012/harder-better-faster-stronger/) and felt generally happier writing
+start](/2012/02/19/harder-better-faster-stronger/) and felt generally happier writing
 for it. I managed to write twelve posts — a small number, but writing a lot
 wasn't in my plans anyway. I wanted to write at least once a month, and I got
 closer than ever.
