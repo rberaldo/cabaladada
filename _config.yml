@@ -6,7 +6,7 @@ markdown: kramdown
 permalink: pretty
 lsi: false
 highlighter: rouge
-exclude: ["deploy.sh", "README.markdown"]
+exclude: ["deploy.sh", "README.markdown", "tools"]
 defaults:
   - scope:
       type: posts
