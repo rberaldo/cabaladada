@@ -5,7 +5,7 @@ description: Rafael Beraldo's rants
 markdown: kramdown
 permalink: pretty
 lsi: false
-highlighter: pygments
+highlighter: rouge
 exclude: ["deploy.sh", "README.markdown"]
 defaults:
   - scope:
