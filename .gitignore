@@ -2,3 +2,4 @@
 _site
 _drafts
 deploy.sh
+.DS_Store
