@@ -3,28 +3,22 @@
 # text:  Markdown; separate paragraphs with a blank line
 # embed: optional; an iframe shown under the text, in a CRT frame (src, title, height)
 
+- title: Radioamadorismo para montanhistas (CERJ, 2026)
+  text: |
+  Palestra realizado no Clube Excursionista Rio de Janeiro (CERJ) em novembro de 2026. Abordei o básico sobre radioamadorismo e o seu uso na montanha, seja para a comunicação entre os membros da excursão ou cordada, seja com pessoas de fora, via simplex e repetidoras. Os slides estão disponíveis [aqui](/public/cerj-radioamadorismo.pdf).
+
+- title: Radiogambiarras (2026)
+  text: |
+  Pequenas ferramentas para radioamadores, como busca por indicativos livres, visualização das repetidoras cadastradas na Anatel por raio ou por proximidade de uma trilha gravada em GPX e lista buscável de símbolos APRS. Disponível em [radio-gambiarras.netlify.app](https://radio-gambiarras.netlify.app/).
+
 - title: LaTeX workshops
   text: |
-    I've been invited to teach [LaTeX workshops at SciELO](https://github.com/rberaldo/workshop-latex-scielo) and [opensanca](https://github.com/opensanca/workshop-latex). These experiences were great and I'm looking forward to the next ones.
+    I've been invited to teach [LaTeX workshops at SciELO](https://github.com/rberaldo/workshop-latex-scielo) and [opensanca](https://github.com/opensanca/workshop-latex).
 
 - title: sancaLUG
   text: |
-    Since September 2016, I've been part of [sancaLUG](https://sancalug.org/), a Linux User Group in São Carlos area. We've organized some installfests, talk nights, and celebrations like Arduino Day and the Software Freedom Day.
+    From 2016 to 2018, I was actively involved with [sancaLUG](https://sancalug.org/), a Linux User Group in São Carlos area. We've organized some installfests, talk nights, and celebrations like Arduino Day and the Software Freedom Day.
 
 - title: "*Contos Discordianos*"
   text: |
-    *Contos Discordianos* is a discordian book of short stories. You can grab a copy at [Bookess](http://www.bookess.com/read/8255-contos-discordianos/readers/) or download the source code from [GitHub](https://github.com/rberaldo/Contos-Discordianos). It was typeset using the amazing LaTeX!
-
-- title: Repositório de Letras
-  text: |
-    In order to help my fellow students of Literature and Linguistics, I set up a website with a number of classic texts in PDF. They’re texts you’re likely to read in college.
-
-    Go to [letras.cabaladada.org](http://letras.cabaladada.org/) to enjoy this little collection of texts.
-
-- title: Labs in Brazil
-  text: |
-    Map with psycholinguistics labs in Brazil. Data compiled by me and chart made by [Igor Costa](https://igordeo-costa.github.io/).
-  embed:
-    src: /public/labs-brasil.html
-    title: Map of psycholinguistics labs in Brazil
-    height: 400
+    *Contos Discordianos* is a discordian book of short stories. At one point, you could grab a copy at [Bookess](http://www.bookess.com/read/8255-contos-discordianos/readers/). The source code is still available on [GitHub](https://github.com/rberaldo/Contos-Discordianos).
