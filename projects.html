@@ -1,10 +1,10 @@
 ---
 layout: page
 prompt: ls ~/projects/
-title: rberaldo's projects
+title: projetos do rberaldo
 ---
 
-<p>These are a few of my projects.</p>
+<p>Alguns dos meus projetos</p>
 {% comment %} The projects themselves live in _data/projects.yml. {% endcomment %}
 {% for project in site.data.projects %}
 <h2>{{ project.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</h2>

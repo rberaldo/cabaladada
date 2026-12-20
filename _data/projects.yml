@@ -5,20 +5,20 @@
 
 - title: Radioamadorismo para montanhistas (CERJ, 2026)
   text: |
-  Palestra realizado no Clube Excursionista Rio de Janeiro (CERJ) em novembro de 2026. Abordei o básico sobre radioamadorismo e o seu uso na montanha, seja para a comunicação entre os membros da excursão ou cordada, seja com pessoas de fora, via simplex e repetidoras. Os slides estão disponíveis [aqui](/public/cerj-radioamadorismo.pdf).
+    Palestra realizado no Clube Excursionista Rio de Janeiro (CERJ) em novembro de 2026. Abordei o básico sobre radioamadorismo e o seu uso na montanha, seja para a comunicação entre os membros da excursão ou cordada, seja com pessoas de fora, via simplex e repetidoras. Os slides estão disponíveis [aqui](/public/cerj-radioamadorismo.pdf).
 
 - title: Radiogambiarras (2026)
   text: |
-  Pequenas ferramentas para radioamadores, como busca por indicativos livres, visualização das repetidoras cadastradas na Anatel por raio ou por proximidade de uma trilha gravada em GPX e lista buscável de símbolos APRS. Disponível em [radio-gambiarras.netlify.app](https://radio-gambiarras.netlify.app/).
+    Pequenas ferramentas para radioamadores, como busca por indicativos livres, visualização das repetidoras cadastradas na Anatel por raio ou por proximidade de uma trilha gravada em GPX e lista buscável de símbolos APRS. Disponível em [radio-gambiarras.netlify.app](https://radio-gambiarras.netlify.app/).
 
 - title: LaTeX workshops
   text: |
-    I've been invited to teach [LaTeX workshops at SciELO](https://github.com/rberaldo/workshop-latex-scielo) and [opensanca](https://github.com/opensanca/workshop-latex).
+    Fui convidado para dar [workshops de LaTeX no SciELO](https://github.com/rberaldo/workshop-latex-scielo) e no [opensanca](https://github.com/opensanca/workshop-latex).
 
-- title: sancaLUG
+- title: sancaLUG (2016–2018)
   text: |
-    From 2016 to 2018, I was actively involved with [sancaLUG](https://sancalug.org/), a Linux User Group in São Carlos area. We've organized some installfests, talk nights, and celebrations like Arduino Day and the Software Freedom Day.
+    Entre 2016 e 2018, fiz parte do [sancaLUG](https://sancalug.org/), um Grupo de Usuários de Linux em São Carlos. Nós organizamos installfests, noites de palavras e eventos como o Arduino Day e o Software Freedom Day.
 
 - title: "*Contos Discordianos*"
   text: |
-    *Contos Discordianos* is a discordian book of short stories. At one point, you could grab a copy at [Bookess](http://www.bookess.com/read/8255-contos-discordianos/readers/). The source code is still available on [GitHub](https://github.com/rberaldo/Contos-Discordianos).
+    *Contos discordianos* é um livro de contos escritos por autores discordianos, com introdução do Ibrahim Cesar e organização e diagramação minhas. Há alguns anos, dava para comprar uma cópia no [Bookess](http://www.bookess.com/read/8255-contos-discordianos/readers/), que já deixou de existir.  O código fonte e o PDF estão disponíveis em [GitHub](https://github.com/rberaldo/Contos-Discordianos).
