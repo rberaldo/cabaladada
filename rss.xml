@@ -8,8 +8,8 @@ layout: null
     <title>Cabaladadá</title>
     <link>http://www.cabaladada.org/</link>
     <atom:link href="http://www.cabaladada.org/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Rafael Beraldo's rants</description>
-    <language>en-us</language>
+    <description>Blog do Rafael Beraldo</description>
+    <language>pt-br</language>
     <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
 

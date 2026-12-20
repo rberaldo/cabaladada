@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}"{% if page.bare %} class="page-lost"{% endif %}>
+<html lang="{{ page.lang | default: 'pt-BR' }}"{% if page.bare %} class="page-lost"{% endif %}>
 
   <head>
     <meta charset="utf-8" />
@@ -33,7 +33,7 @@
     {{ content }}
 
     {% unless page.bare %}
-    <footer class="site" lang="en">
+    <footer class="site" lang="pt-BR">
       {% include footer.html %}
     </footer>
     {% endunless %}

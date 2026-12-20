@@ -12,7 +12,7 @@
         {% include apple.svg %}
         <p class="wordmark-red" aria-hidden="true">cabaladadá</p>
       </div>
-      <p class="tagline">{{ site.description | replace: "'", "’" }}, since {{ site.posts.last.date | date: "%Y" }}</p>
+      <p class="tagline">{{ site.description | replace: "'", "’" }}, desde {{ site.posts.last.date | date: "%Y" }}</p>
       {% include prompt.html cmd="fortune discordia" %}
       <p class="out">Hail Eris! All hail Discordia!</p>
       {% include prompt.html cursor=true %}

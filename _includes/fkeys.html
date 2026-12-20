@@ -6,9 +6,9 @@
 {%- elsif page.url == "/projects/" -%}{%- assign here = "projects" -%}
 {%- elsif page.url == "/about/" -%}{%- assign here = "about" -%}
 {%- endif -%}
-<nav class="fkeys" aria-label="site" lang="en">
+<nav class="fkeys" aria-label="site" lang="pt-BR">
   <a href="/"{% if here == "home" %} {{ current }}{% endif %}><kbd>F1</kbd>/home</a>
   <a href="/blog/"{% if here == "blog" %} {{ current }}{% endif %}><kbd>F2</kbd>/blog</a>
-  <a href="/projects/"{% if here == "projects" %} {{ current }}{% endif %}><kbd>F3</kbd>/projects</a>
-  <a href="/about/"{% if here == "about" %} {{ current }}{% endif %}><kbd>F4</kbd>/about</a>
+  <a href="/projects/"{% if here == "projects" %} {{ current }}{% endif %}><kbd>F3</kbd>/projetos</a>
+  <a href="/about/"{% if here == "about" %} {{ current }}{% endif %}><kbd>F4</kbd>/sobre</a>
 </nav>

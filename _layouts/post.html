@@ -15,7 +15,7 @@ layout: default
 {{ content }}
     </div>
     {% if page.previous or page.next %}
-    <nav class="pager" aria-label="more posts" lang="en">
+    <nav class="pager" aria-label="mais posts" lang="pt-BR">
       {% if page.previous %}<a href="{{ page.previous.url }}" rel="prev"><kbd>PgUp</kbd><span lang="{{ page.previous.lang | default: 'pt-BR' }}">{{ page.previous.title }}</span></a>{% endif %}
       {% if page.next %}<a href="{{ page.next.url }}" rel="next"><kbd>PgDn</kbd><span lang="{{ page.next.lang | default: 'pt-BR' }}">{{ page.next.title }}</span></a>{% endif %}
     </nav>
